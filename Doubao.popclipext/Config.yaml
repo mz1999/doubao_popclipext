@@ -1,0 +1,23 @@
+# PopClip Extension for Doubao
+# Opens URLs in the Doubao app
+
+name: Doubao
+identifier: tech.mazhen.popclip.extension.doubao
+description: Open URLs in Doubao app
+icon: doubao.png
+
+# Activate when selected text is a URL (with or without protocol)
+regex: '(?i)^(https?://)?[a-z0-9][a-z0-9-]*(\.[a-z0-9][a-z0-9-]*)+(/.*)?$'
+
+# Check if Doubao app is installed
+requirements:
+  - com.bot.pc.doubao
+
+# AppleScript to open URL in Doubao
+applescript: |
+  set urlText to "{popclip text}"
+  -- Add https:// prefix if missing
+  if urlText does not start with "http://" and urlText does not start with "https://" then
+    set urlText to "https://" & urlText
+  end if
+  do shell script "open -a Doubao " & quoted form of urlText
