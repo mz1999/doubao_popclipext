@@ -9,15 +9,15 @@ icon: doubao.png
 # Activate when selected text is a URL (with or without protocol)
 regex: '(?i)^(https?://)?[a-z0-9][a-z0-9-]*(\.[a-z0-9][a-z0-9-]*)+(/.*)?$'
 
-# Check if Doubao app is installed
+# Check if Doubao Browser app is installed
 requirements:
-  - com.bot.pc.doubao
+  - com.bot.pc.doubao.browser
 
-# AppleScript to open URL in Doubao
+# AppleScript to open URL in Doubao Browser
 applescript: |
   set urlText to "{popclip text}"
   -- Add https:// prefix if missing
   if urlText does not start with "http://" and urlText does not start with "https://" then
     set urlText to "https://" & urlText
   end if
-  do shell script "open -a Doubao " & quoted form of urlText
+  do shell script "open -a 'Doubao Browser' " & quoted form of urlText

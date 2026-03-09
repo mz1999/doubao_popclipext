@@ -1,6 +1,6 @@
 # PopClip Doubao Extension
 
-用豆包 app 打开网址的 PopClip 扩展。
+用豆包浏览器 (Doubao Browser) 打开网址的 PopClip 扩展。
 
 ## 演示
 
@@ -18,7 +18,7 @@
 
 - macOS 10.15+
 - [PopClip](https://www.popclip.app/) 2024.12 或更高版本
-- [豆包 macOS 客户端](https://www.doubao.com/)
+- [豆包浏览器 macOS 客户端](https://www.doubao.com/browser)
 
 ## 安装
 
